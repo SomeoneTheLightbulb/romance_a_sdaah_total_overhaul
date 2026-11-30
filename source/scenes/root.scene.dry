@@ -366,9 +366,9 @@ Q.budget = 4;
 
 // scene types
 Q.social_life = 48;
-Q.old_middle = 13;
-Q.new_middle = 14;
-Q.rural = 25;
+Q.responsibilities = 14;
+Q.hobbies = 13;
+Q.outside_activities = 25;
 Q.intimate = 8.6;
 Q.home_life = 30;
 
@@ -376,7 +376,7 @@ Q.inflation = 2.9;
 Q.economic_growth = 4.4;
 Q.economic_expansion = 0;
 
-Q.classes = ['social_life', 'old_middle', 'new_middle', 'rural', 'intimate', 'home_life'];
+Q.classes = ['social_life', 'responsibiliities', 'hobbies', 'outside_activities', 'intimate', 'home_life'];
 Q.parties = ['h', 'g', 'kd', 'cf', 't', 'd', 'y', 'other_left', 'other_right', 'other'];
 
 // the others bloc breaks down
@@ -396,38 +396,38 @@ Q.social_life_other = 10;
 Q.social_life_other_left = 0;
 Q.social_life_other_right = 0;
 
-Q.old_middle_kpd = 1;
-Q.old_middle_spd = 8;
-Q.old_middle_ddp = 23;
-Q.old_middle_z = 10;
-Q.old_middle_dvp = 22;
-Q.old_middle_dnvp = 10;
-Q.old_middle_nsdap = 4;
-Q.old_middle_other = 22;
-Q.old_middle_other_left = 0;
-Q.old_middle_other_right = 0;
+Q.responsibilities_h = 0;
+Q.responsibilities_g = 4;
+Q.responsibilities_kd = 10;
+Q.responsibilities_cf = 6;
+Q.responsibilities_t = 27;
+Q.responsibilities_d = 24;
+Q.responsibilities_y = 9;
+Q.responsibilities_other = 20;
+Q.responsibilities_other_left = 0;
+Q.responsibilities_other_right = 0;
 
-Q.new_middle_kpd = 0;
-Q.new_middle_spd = 4;
-Q.new_middle_ddp = 10;
-Q.new_middle_z = 6;
-Q.new_middle_dvp = 27;
-Q.new_middle_dnvp = 24;
-Q.new_middle_nsdap = 9;
-Q.new_middle_other = 20;
-Q.new_middle_other_left = 0;
-Q.new_middle_other_right = 0;
+Q.hobbies_h = 1;
+Q.hobbies_g = 8;
+Q.hobbies_kd = 23;
+Q.hobbies_cf = 10;
+Q.hobbies_t = 22;
+Q.hobbies_d = 10;
+Q.hobbies_y = 4;
+Q.hobbies_other = 22;
+Q.hobbies_other_left = 0;
+Q.hobbies_other_right = 0;
 
-Q.rural_kpd = 0;
-Q.rural_spd = 9;
-Q.rural_ddp = 4;
-Q.rural_z = 5;
-Q.rural_dvp = 15;
-Q.rural_dnvp = 46;
-Q.rural_nsdap = 3;
-Q.rural_other = 16;
-Q.rural_other_left = 0;
-Q.rural_other_right = 0;
+Q.outside_activities_h = 0;
+Q.outside_activities_g = 9;
+Q.outside_activities_kd = 4;
+Q.outside_activities_cf = 5;
+Q.outside_activities_t = 15;
+Q.outside_activities_d = 46;
+Q.outside_activities_y = 3;
+Q.outside_activities_other = 16;
+Q.outside_activities_other_left = 0;
+Q.outside_activities_other_right = 0;
 
 Q.intimate_h = 50;
 Q.intimate_g = 21;
@@ -510,7 +510,8 @@ Q.in_centrist_coalition = 0;
 Q.in_center_right_coalition = 0;
 // Right-wing Coalition = Childhood Friend + Tsundere + Delinquent + Others-right if Others Bloc breaks down
 Q.in_right_wing_coalition = 0;
-// Radical Right Coalition = Childhood Friend + Delinquent + Yandere. Worlds most unstable coalition, probably should be an achievement
+// Radical Right Coalition = Childhood Friend + Delinquent + Yandere
+// Worlds most unstable coalition, probably should be an achievement if either a cf or d player successfully holds this coalition together
 Q.in_radical_right_coalition = 0;
 // Far Right Coalition = Delinquent + Yandere
 Q.in_far_right_coalition = 0;
@@ -525,6 +526,7 @@ Q.in_d_majority = 0;
 Q.in_y_majority = 0;
 
 // if you're in a coalition, this is an incremental counter for how many times dissent has happened from your coalition partners.
+// more complex than the original's "the right" which is just the dvp or z, wheres the ddp calling a vonc?
 Q.h_coalition_dissent = 0;
 Q.g_coalition_dissent = 0;
 Q.kd_coalition_dissent = 0;
