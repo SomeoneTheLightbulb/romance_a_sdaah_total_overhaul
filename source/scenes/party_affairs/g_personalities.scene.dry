@@ -1,4 +1,4 @@
-title: Questions of Ideology
+title: Moment of Reflection
 new-page: true
 is-card: true
 tags: party_affairs
@@ -8,16 +8,16 @@ card-image: img/arbeiterbew.jpg
 max-visits: 3
 #subtitle: Setting the party's ideological direction.
 
-= Questions of Ideology
+= Moment of Reflection
 
-The SPD is torn between many different ideological currents. What should be our primary ideological guidance for now?
+At the end of the day, you take a moment to reflect on what you've done, mostly unconsciously. What should you work towards?
 
-[? if ideology != 0 : We have previously chosen a [+ ideology +] ideology. Changing it will likely have drawbacks. ?]
-
-- @class_struggle: Class struggle and preparing the proletariat for the revolution are our primary goals.
-- @centrist: The Center Marxism of Karl Kautsky remains the best way to resolve our internal contradictions.
-- @labor: We should work with the trade unions to improve the lives of workers.
-- @reform: Following Eduard Bernstein, we should work for ethical socialism, strengthen democracy, and expand the party's electorate.
+- @g_energetic: Keeping yourself active and doing new things with [+ protagonist +] and his friends.
+- @g_outgoing: Balancing your energy with everyone else to build up rapport.
+- @g_cheerful: Toning down your energy to let everyone else catch up.
+- @g_friendly: Settling down and develop your relationship with [+ protagonist +].
+- @g_affectionate: Start telling [+ protagonist +] that you like him while hanging out.
+- @g_devoted: Use more than words, let your actions show how much you're beginning to fall for [+ protagonist +].
 - @easy_discard
 
 @class_struggle
