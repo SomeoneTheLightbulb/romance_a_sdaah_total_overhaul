@@ -1,12 +1,12 @@
 title: Moment of Reflection
 new-page: true
+on-arrival: week_actions += 1; old_g_personality = g_personality; g_personality_timer = 18
 is-card: true
-tags: party_affairs
-view-if: ideology_timer = 0
-on-arrival: month_actions += 1; old_ideology = ideology; ideology_timer = 18
 card-image: img/arbeiterbew.jpg
+view-if: g_personality_timer = 0
+tags: party_affairs
 max-visits: 3
-#subtitle: Setting the party's ideological direction.
+#subtitle: Subtitly shifting the genki player's personalities before the "party congress".
 
 = Moment of Reflection
 
@@ -20,51 +20,34 @@ At the end of the day, you take a moment to reflect on what you've done, mostly 
 - @g_devoted: Use more than words, let your actions show how much you're beginning to fall for [+ protagonist +].
 - @easy_discard
 
-@class_struggle
-on-arrival: {!
-if (Q.ideology && Q.ideology != "left") {
-    Q.changed = 1;
-}
-!}
-go-to: changed if changed = 1
-on-departure: ideology = "left"; left_strength += 10; communist_coalition += 1; left_dissent -= 5; z_relation -= 3; dvp_relation -= 5; nationalization_support += 1; kpd_relation += 3
+@g_energetic
+on-departure: g_personality = "energetic"; g_energetic_strength += 10; g_energetic_dissent -= 5; g_kd_relation -= 3; g_cf_relation -= 3; g_t_relation -= 5; nationalization_support += 1; h_g_relation += 3
 
 The radical left of the party supports a course of class struggle, and potentially a reconcilliation with the Communists.
 
-@centrist
-on-arrival: {!
-if (Q.ideology && Q.ideology != "centrist") {
-    Q.changed = 1;
-}
-!}
-go-to: changed if changed = 1
-on-departure: ideology = "centrist"; center_strength += 10; center_dissent -= 10; left_dissent -= 5; reformist_dissent -= 5
+@g_outgoing
+on-departure: g_personality = "outgoing"; g_outgoing_strength += 10; g_outgoing_dissent -= 10; g_energetic_dissent -= 5; g_friendly_dissent -= 5
 
 The Center Marxists, represented by Kautsky and Hilferding, support a middle course of preparing for revolution while building up the consciousness of the working class.
 
-@labor
-on-arrival: {!
-if (Q.ideology && Q.ideology != "labor") {
-    Q.changed = 1;
-}
-!}
-go-to: changed if changed = 1
-on-departure: ideology = "labor"; labor_strength += 10; wtb_support += 1; labor_dissent -= 5; kpd_relation -= 3
+@g_cheerful
+on-departure: g_personality = "cheerful"; g_cheerful_strength += 10; g_cheerful_dissent -= 5; g_kd_relation += 3; h_g_relation -= 3
 
 The labor wing of the party supports continued particpation in government in order to provide benefits to the workers, and the creation of public works programs for employment.
 
-@reform
-on-arrival: {!
-if (Q.ideology && Q.ideology != "reformist") {
-    Q.changed = 1;
-}
-!}
-go-to: changed if changed = 1
-on-departure: ideology = "reformist"; reformist_strength += 10; democratization += 1; reformist_dissent -= 5; z_relation += 5; dvp_relation += 5; kpd_relation -= 8; moderate_plan_support += 1
+@g_friendly
+on-departure: g_personality = "friendly"; g_friendly_strength += 10; g_friendly_dissent -= 5; g_kd_relation += 5; g_cf_relation += 5; g_t_relation += 5; h_g_relation -= 8
 
 The reformist wing of the party seeks to preserve the Republic and the democratic system of government, and is most supportive of coalitions with the other pro-democracy parties.
 
-@changed
-on-arrival: left_dissent += 5; center_dissent += 5; labor_dissent += 5; reformist_dissent += 5
+@g_affectionate
+on-departure: g_personality = "affectionate"; g_affectionate_strength += 10; g_affectionate_dissent -= 5; g_protagonist_relation += 5; g_kd_relation += 3; cf_assertive_strength += 5; g_t_relation -= 3; h_g_relation -= 3
+view-if: peoples_party == 1
 
-We have changed ideologies. Many in the party feel unmoored.
+The reformist wing of the party seeks to preserve the Republic and the democratic system of government, and is most supportive of coalitions with the other pro-democracy parties.
+
+@g_devoted
+on-departure: g_personality = "devoted"; g_devoted_strength += 10; g_devoted_dissent -= 5; g_protagonist_relation += 3; g_protagonist_romantic_relation += 1; g_cf_relation -= 5; cf_assertive_strength += 10; g_t_relation -= 5; h_g_relation -= 5
+view-if: peoples_party == 1
+
+The reformist wing of the party seeks to preserve the Republic and the democratic system of government, and is most supportive of coalitions with the other pro-democracy parties.
